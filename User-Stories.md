@@ -25,3 +25,36 @@
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the signup and login pages to allow me to visit the site as a guest without signing up or logging in.
 * I can click on a Demo User button to log me in and allow me access as a normal user so that I can test the site's features and functionality without needing to stop and enter credentials.
 
+## Creating Goals
+### While I'm on the goals page:
+* As a registered user, I would like to be able to create goals for my fitness journey; falling under the umbrellas of either Weight Loss, Maintenance, or Weight Gain. 
+
+## Reading Goals
+### While I'm on the goals page:
+As a registered user, I would like to be able to see my goals displayed clearly.
+
+## Updating Goals
+### While I'm on the goals page:
+* As a registered user, I would like to be able to update/change my goals after creating them.
+
+## Deleting Goals
+### While I'm on the goals page:
+* As a registered user, I would like to be able to delete any of my current goals.
+
+## Adding Food Items to the Food Log
+### While I'm on the food diary page:
+* As a registered user, I would like to be able to add food item/s to a portion of the day: Breakfast, Lunch, Dinner and/or Snack.
+
+## Reading Food Log
+### While I'm on the food diary page:
+* As a registered user, I would like to be able to see the food item/s I've previously added and the overall calorie count and macros breakdown for that portion of the day.
+
+## Updating Food Items within the Food Log
+### While I'm on the food diary page:
+* As a registered user, I would like to be able to update the food item/s that I've previously added and see the change in calorie count and different variation of macro's breakdown for the portion of the day in which the food item was added.
+
+## Deleting Food Items from Food Log
+### While I'm on the food diary page:
+* As a registered user, I would like to be able to delete food item/s that I've previously added and see the change in calorie count and different variation of macro's breakdown for the portion of the day in which the food item was added.
+
+
